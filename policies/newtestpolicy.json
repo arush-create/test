@@ -1,0 +1,39 @@
+{
+  "instance_group_id": "0000-0000-0000-0000",
+  "source_sha256": "7377fe8f7071c7618520b9b16bffb85f5de84e75f48bf040c7f3ba4c442607fc",
+  "revision": "129c8fbc-9fbc-4c50-a755-dce9c0c0cb9f",
+  "created_by": "ibmconcert",
+  "updated_by": "ibmconcert",
+  "product_id": "workflows",
+  "enforcement_point": "workflows.save",
+  "builder_state": {
+    "conditionSetJoiner": "or",
+    "conditionSets": [
+      {
+        "conditionJoiner": "and",
+        "conditions": [
+          {
+            "attribute": "name",
+            "id": "condition-1796338667897-119",
+            "operator": "notEquals",
+            "value": "ticket-id"
+          }
+        ],
+        "effect": "deny",
+        "enforcementType": "variables",
+        "id": "condition-set-1796338661313-98",
+        "itemMatch": "none",
+        "message": "tes-policy",
+        "name": "new-test"
+      }
+    ]
+  },
+  "id": "newtestpolicy",
+  "name": "newtestpolicy",
+  "policy_type": "workflows",
+  "package": "concert.instance_groups.g_0000_h0000_h0000_h0000.workflows.save.policy_newtestpolicy",
+  "mode": "generated",
+  "object_key": "policies/newtestpolicy.rego",
+  "created_at": "2026-12-03T22:58:09.091904653Z",
+  "updated_at": "2026-12-03T22:58:09.091904653Z"
+}
