@@ -4,7 +4,8 @@
       "instance_group_id": "0000-0000-0000-0000",
       "id": "new-policy",
       "revision": "147614d0-100c-416d-90cf-cfa8f554b5be",
-      "source": "minio"
+      "source": "minio",
+      "git_commit_sha": "7a85592efbe93b3b88323dc3695b9e3fc7f365f2"
     },
     {
       "instance_group_id": "0000-0000-0000-0000",
@@ -41,9 +42,9 @@
       "source": "minio"
     }
   ],
-  "revision": "75e847d8-5144-4307-98bd-c43ae108dfe2",
-  "version": "20261203T225826Z-bc945541-120d-4e77-b192-200fc5f66372",
-  "object_key": "bundles/20261203T225826Z-bc945541-120d-4e77-b192-200fc5f66372/bundle.tar.gz",
+  "revision": "0cf52d61-2c74-43d5-93e0-64a9836ec649",
+  "version": "20261203T235720Z-913c9720-eb12-41a9-9b73-868381799b10",
+  "object_key": "bundles/20261203T235720Z-913c9720-eb12-41a9-9b73-868381799b10/bundle.tar.gz",
   "download_url": "/platform_hub/core/api/v1/policy_engine/bundles/latest/download",
   "policy_count": 6,
   "policy_ids": [
@@ -54,6 +55,6 @@
     "test1",
     "testpolicy"
   ],
-  "size_bytes": 1546,
-  "created_at": "2026-12-03T22:58:26.370389773Z"
+  "size_bytes": 1578,
+  "created_at": "2026-12-03T23:57:20.01138852Z"
 }
