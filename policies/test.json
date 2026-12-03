@@ -1,0 +1,19 @@
+{
+  "instance_group_id": "0000-0000-0000-0000",
+  "published_source": "git",
+  "published_git_commit_sha": "1410e7041ee444a80c4343ce2ddfbba2c0aef92f",
+  "source_sha256": "5620545fa7295a28d68fd4dc250b7d336e5b5f2b7ae511d93de2bcd2054ecff5",
+  "revision": "907f3210-7360-44c2-b81b-da7518233b98",
+  "created_by": "ibmconcert",
+  "updated_by": "ibmconcert",
+  "product_id": "workflows",
+  "enforcement_point": "workflows.save",
+  "id": "test",
+  "name": "test",
+  "policy_type": "workflows",
+  "package": "concert.instance_groups.g_0000_h0000_h0000_h0000.workflows.save.policy_test",
+  "mode": "raw",
+  "object_key": "policies/test.rego",
+  "created_at": "2026-11-23T19:44:17.487738691Z",
+  "updated_at": "2026-11-23T19:48:46.598485999Z"
+}

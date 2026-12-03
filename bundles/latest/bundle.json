@@ -1,0 +1,51 @@
+{
+  "publications": [
+    {
+      "instance_group_id": "0000-0000-0000-0000",
+      "id": "new-policy",
+      "revision": "147614d0-100c-416d-90cf-cfa8f554b5be",
+      "source": "minio"
+    },
+    {
+      "instance_group_id": "0000-0000-0000-0000",
+      "id": "sample-authz-policy",
+      "revision": "224ed82b-e0c4-42da-b64b-5e223be8b08e",
+      "source": "minio",
+      "git_commit_sha": "a6e666d308b292dfd264ff23303027fb81211f0e"
+    },
+    {
+      "instance_group_id": "0000-0000-0000-0000",
+      "id": "test",
+      "revision": "907f3210-7360-44c2-b81b-da7518233b98",
+      "source": "git",
+      "git_commit_sha": "1410e7041ee444a80c4343ce2ddfbba2c0aef92f"
+    },
+    {
+      "instance_group_id": "0000-0000-0000-0000",
+      "id": "test1",
+      "revision": "0c12d0b3-5e26-4747-9917-948bff851db9",
+      "source": "minio",
+      "git_commit_sha": "ae991e2a0d8d80aa28945e6020d8fe9f18f56733"
+    },
+    {
+      "instance_group_id": "0000-0000-0000-0000",
+      "id": "testpolicy",
+      "revision": "308f9a17-6c60-45d0-a252-33904311bb6a",
+      "source": "minio"
+    }
+  ],
+  "revision": "e44b12a4-a503-430c-8863-737316017ada",
+  "version": "20261203T170501Z-2fe21b85-d74a-4acf-b195-2f51dc8970db",
+  "object_key": "bundles/20261203T170501Z-2fe21b85-d74a-4acf-b195-2f51dc8970db/bundle.tar.gz",
+  "download_url": "/platform_hub/core/api/v1/policy_engine/bundles/latest/download",
+  "policy_count": 5,
+  "policy_ids": [
+    "new-policy",
+    "sample-authz-policy",
+    "test",
+    "test1",
+    "testpolicy"
+  ],
+  "size_bytes": 1378,
+  "created_at": "2026-12-03T17:05:01.895764518Z"
+}
