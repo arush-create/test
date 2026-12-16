@@ -1,0 +1,17 @@
+{
+  "instance_group_id": "0000-0000-0000-0000",
+  "source_sha256": "8dbe1acab28645a7cb967b1f716bbbdf5c1d62d7560dd0b9944a56d6d49d8cbf",
+  "revision": "3ae25c61-27f5-48c3-b562-678f0da2356a",
+  "created_by": "ibmconcert",
+  "updated_by": "ibmconcert",
+  "product_id": "workflows",
+  "enforcement_point": "workflows.run",
+  "id": "review-skipped-actions",
+  "name": "Zebra review skipped actions",
+  "policy_type": "workflows",
+  "package": "concert.instance_groups.g_0000_h0000_h0000_h0000.workflows.run.policy_review_skipped_actions",
+  "mode": "generated",
+  "object_key": "policies/review-skipped-actions.rego",
+  "created_at": "2026-12-15T07:29:23.140217639Z",
+  "updated_at": "2026-12-15T07:29:23.140217639Z"
+}

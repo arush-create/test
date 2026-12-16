@@ -1,0 +1,18 @@
+{
+  "instance_group_id": "0000-0000-0000-0000",
+  "source_sha256": "dd2b822d98579eba19642e5c95d737e9a8a7a432884a241e1734ba2b376a6908",
+  "revision": "928afd9b-f42c-4039-8aba-86515a9120be",
+  "created_by": "ibmconcert",
+  "updated_by": "ibmconcert",
+  "product_id": "workflows",
+  "enforcement_point": "workflows.save",
+  "id": "block-tmp-path",
+  "name": "Block tmp path",
+  "description": "100% blocked, coverage_rule",
+  "policy_type": "workflows",
+  "package": "concert.instance_groups.g_0000_h0000_h0000_h0000.workflows.save.policy_block_tmp_path",
+  "mode": "generated",
+  "object_key": "policies/block-tmp-path.rego",
+  "created_at": "2026-12-15T07:29:22.947101669Z",
+  "updated_at": "2026-12-15T07:29:22.947101669Z"
+}

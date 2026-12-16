@@ -1,0 +1,18 @@
+{
+  "instance_group_id": "0000-0000-0000-0000",
+  "source_sha256": "35e7e4160d43639a027d09bb8cd1199c35ec87d02cb6344d1515be660303fbf7",
+  "revision": "a8cd5ea8-8a8d-4793-b720-1dcf4b9b56eb",
+  "created_by": "ibmconcert",
+  "updated_by": "ibmconcert",
+  "product_id": "workflows",
+  "enforcement_point": "workflows.save",
+  "id": "deny-all-runs-example",
+  "name": "Banana deny sample",
+  "description": "Sample deny rule",
+  "policy_type": "workflows",
+  "package": "concert.instance_groups.g_0000_h0000_h0000_h0000.workflows.save.policy_deny_all_runs_example",
+  "mode": "generated",
+  "object_key": "policies/deny-all-runs-example.rego",
+  "created_at": "2026-12-15T07:29:23.332209912Z",
+  "updated_at": "2026-12-15T07:29:23.332209912Z"
+}

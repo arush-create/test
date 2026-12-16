@@ -1,0 +1,18 @@
+{
+  "instance_group_id": "0000-0000-0000-0000",
+  "source_sha256": "d3dfe1dfb18da3f62cd88dc7b21e67f0b8c703b3d12a7f8ef6bb0d51be95494c",
+  "revision": "51155867-234a-49b1-952d-b14df9af3761",
+  "created_by": "ibmconcert",
+  "updated_by": "ibmconcert",
+  "product_id": "workflows",
+  "enforcement_point": "workflows.save",
+  "id": "owner-check",
+  "name": "apple owner check",
+  "description": "Only ibmconcert may own saved workflows",
+  "policy_type": "workflows",
+  "package": "concert.instance_groups.g_0000_h0000_h0000_h0000.workflows.save.policy_owner_check",
+  "mode": "generated",
+  "object_key": "policies/owner-check.rego",
+  "created_at": "2026-12-15T07:29:22.755737131Z",
+  "updated_at": "2026-12-15T07:29:22.755737131Z"
+}

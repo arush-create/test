@@ -1,0 +1,18 @@
+{
+  "instance_group_id": "0000-0000-0000-0000",
+  "source_sha256": "6b548aba45e8cfeeed684f0dcc719eef9c78c7ec9dab2002156463c3abaf02ce",
+  "revision": "2e637567-5a44-4cd0-9328-ae04858f20b7",
+  "created_by": "ibmconcert",
+  "updated_by": "ibmconcert",
+  "product_id": "workflows",
+  "enforcement_point": "workflows.run",
+  "id": "ticket-required",
+  "name": "Production ticket required",
+  "description": "Review runs without a ticket",
+  "policy_type": "workflows",
+  "package": "concert.instance_groups.g_0000_h0000_h0000_h0000.workflows.run.policy_ticket_required",
+  "mode": "generated",
+  "object_key": "policies/ticket-required.rego",
+  "created_at": "2026-12-15T07:29:22.560380056Z",
+  "updated_at": "2026-12-15T07:29:22.560380056Z"
+}

@@ -2,59 +2,54 @@
   "publications": [
     {
       "instance_group_id": "0000-0000-0000-0000",
-      "id": "new-policy",
-      "revision": "83cfe831-209d-4712-9a6f-91f95305d7f4",
-      "source": "minio",
-      "git_commit_sha": "244f08e86eef1107fbc4b618383a37b312653cef"
+      "id": "block-tmp-path",
+      "revision": "928afd9b-f42c-4039-8aba-86515a9120be",
+      "source": "minio"
     },
     {
       "instance_group_id": "0000-0000-0000-0000",
-      "id": "newtestpolicy",
-      "revision": "129c8fbc-9fbc-4c50-a755-dce9c0c0cb9f",
-      "source": "minio",
-      "git_commit_sha": "2b169f6a3ae1c946d16a94f78957e1424c0783f5"
+      "id": "deny-all-runs-example",
+      "revision": "a8cd5ea8-8a8d-4793-b720-1dcf4b9b56eb",
+      "source": "minio"
     },
     {
       "instance_group_id": "0000-0000-0000-0000",
-      "id": "sample-authz-policy",
-      "revision": "224ed82b-e0c4-42da-b64b-5e223be8b08e",
-      "source": "minio",
-      "git_commit_sha": "a6e666d308b292dfd264ff23303027fb81211f0e"
+      "id": "owner-check",
+      "revision": "51155867-234a-49b1-952d-b14df9af3761",
+      "source": "minio"
     },
     {
       "instance_group_id": "0000-0000-0000-0000",
-      "id": "test",
-      "revision": "907f3210-7360-44c2-b81b-da7518233b98",
-      "source": "git",
-      "git_commit_sha": "1410e7041ee444a80c4343ce2ddfbba2c0aef92f"
+      "id": "restrict-worker-group",
+      "revision": "9ef4ab00-139b-4ccf-a95c-95136c9f0ccb",
+      "source": "minio"
     },
     {
       "instance_group_id": "0000-0000-0000-0000",
-      "id": "test1",
-      "revision": "0c12d0b3-5e26-4747-9917-948bff851db9",
-      "source": "minio",
-      "git_commit_sha": "ae991e2a0d8d80aa28945e6020d8fe9f18f56733"
+      "id": "review-skipped-actions",
+      "revision": "3ae25c61-27f5-48c3-b562-678f0da2356a",
+      "source": "minio"
     },
     {
       "instance_group_id": "0000-0000-0000-0000",
-      "id": "testpolicy",
-      "revision": "308f9a17-6c60-45d0-a252-33904311bb6a",
+      "id": "ticket-required",
+      "revision": "2e637567-5a44-4cd0-9328-ae04858f20b7",
       "source": "minio"
     }
   ],
-  "revision": "c602fa8d-3598-4f6c-b7a1-9d421a75bf26",
-  "version": "20261204T002820Z-36e5d3ed-6d36-4bc0-af51-fbcab2789e09",
-  "object_key": "bundles/20261204T002820Z-36e5d3ed-6d36-4bc0-af51-fbcab2789e09/bundle.tar.gz",
+  "revision": "ce763cd7-ab49-464b-a454-07641c94c9a1",
+  "version": "20261215T073541Z-1dc8a6d8-073c-4dfc-bbcc-71ee54fe985b",
+  "object_key": "bundles/20261215T073541Z-1dc8a6d8-073c-4dfc-bbcc-71ee54fe985b/bundle.tar.gz",
   "download_url": "/platform_hub/core/api/v1/policy_engine/bundles/latest/download",
   "policy_count": 6,
   "policy_ids": [
-    "new-policy",
-    "newtestpolicy",
-    "sample-authz-policy",
-    "test",
-    "test1",
-    "testpolicy"
+    "block-tmp-path",
+    "deny-all-runs-example",
+    "owner-check",
+    "restrict-worker-group",
+    "review-skipped-actions",
+    "ticket-required"
   ],
-  "size_bytes": 1577,
-  "created_at": "2026-12-04T00:28:20.594563879Z"
+  "size_bytes": 1512,
+  "created_at": "2026-12-15T07:35:41.92629696Z"
 }
