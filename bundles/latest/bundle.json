@@ -1,55 +1,11 @@
 {
-  "publications": [
-    {
-      "instance_group_id": "0000-0000-0000-0000",
-      "id": "block-tmp-path",
-      "revision": "928afd9b-f42c-4039-8aba-86515a9120be",
-      "source": "minio"
-    },
-    {
-      "instance_group_id": "0000-0000-0000-0000",
-      "id": "deny-all-runs-example",
-      "revision": "a8cd5ea8-8a8d-4793-b720-1dcf4b9b56eb",
-      "source": "minio"
-    },
-    {
-      "instance_group_id": "0000-0000-0000-0000",
-      "id": "owner-check",
-      "revision": "51155867-234a-49b1-952d-b14df9af3761",
-      "source": "minio"
-    },
-    {
-      "instance_group_id": "0000-0000-0000-0000",
-      "id": "restrict-worker-group",
-      "revision": "9ef4ab00-139b-4ccf-a95c-95136c9f0ccb",
-      "source": "minio"
-    },
-    {
-      "instance_group_id": "0000-0000-0000-0000",
-      "id": "review-skipped-actions",
-      "revision": "3ae25c61-27f5-48c3-b562-678f0da2356a",
-      "source": "minio"
-    },
-    {
-      "instance_group_id": "0000-0000-0000-0000",
-      "id": "ticket-required",
-      "revision": "2e637567-5a44-4cd0-9328-ae04858f20b7",
-      "source": "minio"
-    }
-  ],
-  "revision": "ce763cd7-ab49-464b-a454-07641c94c9a1",
-  "version": "20261215T073541Z-1dc8a6d8-073c-4dfc-bbcc-71ee54fe985b",
-  "object_key": "bundles/20261215T073541Z-1dc8a6d8-073c-4dfc-bbcc-71ee54fe985b/bundle.tar.gz",
+  "publications": [],
+  "revision": "3268a39f-5879-4085-b6f4-4283c407b31d",
+  "version": "20261217T183255Z-6cb18aed-2aa9-4e47-bf9e-8e89600b76a8",
+  "object_key": "bundles/20261217T183255Z-6cb18aed-2aa9-4e47-bf9e-8e89600b76a8/bundle.tar.gz",
   "download_url": "/platform_hub/core/api/v1/policy_engine/bundles/latest/download",
-  "policy_count": 6,
-  "policy_ids": [
-    "block-tmp-path",
-    "deny-all-runs-example",
-    "owner-check",
-    "restrict-worker-group",
-    "review-skipped-actions",
-    "ticket-required"
-  ],
-  "size_bytes": 1512,
-  "created_at": "2026-12-15T07:35:41.92629696Z"
+  "policy_count": 0,
+  "policy_ids": [],
+  "size_bytes": 165,
+  "created_at": "2026-12-17T18:32:55.137249952Z"
 }
